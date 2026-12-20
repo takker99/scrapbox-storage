@@ -17,6 +17,7 @@
     "option-t": "npm:option-t@^50.0.2"
   },
   "compilerOptions": {
+    "skipLibCheck": true,
     "lib": [
       "esnext",
       "dom",
